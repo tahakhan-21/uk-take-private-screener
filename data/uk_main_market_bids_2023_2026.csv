@@ -1,0 +1,109 @@
+quarter,target,bidder,offer_value_gbp_m,premium_pct,bidder_type,status,source,value_note
+2023Q1,Hyve Group plc,Providence Equity Partners; Searchlight Capital Partners,320.0,40.8,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q1,Dignity plc,SPWOne V; Castelnau Group; Phoenix Asset Management,281.0,29.3,Financial,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q1,Seraphine Group plc,Mayfair Equity Partners,19.4,114.0,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,Lookers plc,Alpha Auto Group Holdings,465.4,35.3,Strategic,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,Network International Holdings plc,Brookfield Business Partners; Brookfield Asset Management,2200.0,64.0,Financial,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,Dechra Pharmaceuticals plc,EQT; Abu Dhabi Investment Authority,4500.0,44.0,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,CT Property Trust Limited,LondonMetric Property plc,198.6,34.3,Strategic,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,Civitas Social Housing plc,CK Asset Holdings,485.0,44.4,Strategic,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,Medica Group plc,IK Investment Partners,269.0,32.5,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q2,Industrials REIT Limited,Blackstone Inc.,511.2,42.4,Financial,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q3,DWF Group plc,Inflexion Private Equity Partners,342.0,52.7,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q3,Round Hill Music Royalty Fund Limited,Alchemy Copyrights (Concord),375.6,67.3,Strategic,completed_or_live,Ashurst Public M&A Annual Review 2023,Reported US$468.8m; £ figure as given by source
+2023Q4,Kin and Carta plc,BC Partners,239.0,66.7,PE,competing,Ashurst Public M&A Annual Review 2023,
+2023Q4,Kin and Carta plc,Apax Partners,220.3,41.0,PE,competing,Ashurst Public M&A Annual Review 2023,
+2023Q4,Ten Entertainment Group plc,Trive Capital Partners,287.0,33.1,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q4,ScS Group plc,Poltronesofa S.p.A.,99.39,66.0,Strategic,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q4,TMT Acquisition plc,Belluscura plc,5.78,23.53,Strategic,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2023Q4,The Restaurant Group plc,Apollo Global Management,506.0,34.0,PE,completed_or_live,Ashurst Public M&A Annual Review 2023,
+2024Q1,LXi REIT plc,LondonMetric Property plc,1900.0,9.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q1,abrdn Property Income Trust Limited,Custodian Property Income REIT plc,237.0,29.4,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q1,Wincanton plc,CMA CGM S.A.,604.7,52.0,Strategic,competing_lost,Ashurst UK Public M&A Review 2024,
+2024Q1,Wincanton plc,GXO Logistics,762.0,104.0,Strategic,competing_won,Ashurst UK Public M&A Review 2024,
+2024Q1,Redrow plc,Barratt Developments PLC,2520.0,27.2,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q1,Spirent Communications plc,Viavi Solutions,1010.0,61.4,Strategic,competing_lost,Ashurst UK Public M&A Review 2024,
+2024Q1,Spirent Communications plc,Keysight Technologies,1160.0,85.9,Strategic,competing_won,Ashurst UK Public M&A Review 2024,
+2024Q1,UK Commercial Property REIT Limited,Tritax Big Box REIT PLC,924.0,10.8,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q1,Virgin Money UK PLC,Nationwide Building Society,2900.0,38.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,Foresight Sustainable Forestry Company plc,Averon Park Limited,167.0,32.88,Financial,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,International Distribution Services plc,EP Corporate Group; J&T Capital Partners,3570.0,72.7,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,Hipgnosis Songs Fund Limited,Blackstone Inc.,1270.0,49.2,Financial,competing_won,Ashurst UK Public M&A Review 2024,
+2024Q2,Hipgnosis Songs Fund Limited,Alchemy Copyrights (Concord),1210.0,42.6,Strategic,competing_lost,Ashurst UK Public M&A Review 2024,
+2024Q2,Darktrace plc,Thoma Bravo,4250.0,20.0,PE,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,Tyman plc,Quanex Building Products,788.0,35.1,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,DS Smith Plc,International Paper Company,5800.0,47.7,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,TClarke plc,Regent Acquisitions Limited,89.2,28.0,Financial,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q2,Gresham Technologies plc,STG Partners,146.7,26.94,PE,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q3,Capital & Regional plc,NewRiver REIT plc,147.0,21.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q3,Centamin plc,AngloGold Ashanti plc,1900.0,36.7,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q3,Tritax EuroBox plc,SEGRO plc,552.0,27.0,Strategic,competing_lost,Ashurst UK Public M&A Review 2024,
+2024Q3,Balanced Commercial Property Trust Limited,Starwood Capital Group,673.5,21.5,Financial,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q3,Hargreaves Lansdown plc,CVC; Nordic Capital; Abu Dhabi Investment Authority,5440.0,22.2,PE,completed_or_live,Ashurst UK Public M&A Review 2024,Premium vs price before firm offer; ~54% vs undisturbed price pre-approach (City AM)
+2024Q3,Ascential plc,Informa PLC,1200.0,53.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q3,Global Ports Holding PLC,Global Yatirim Holding,241.0,19.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q3,Britvic plc,Carlsberg A/S,3300.0,36.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q4,Direct Line Insurance Group plc,Aviva plc,3700.0,73.3,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q4,National World plc,Media Concierge (Holdings) Limited,65.1,53.3,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q4,TI Fluid Systems Plc,ABC Technologies Inc.,1040.0,37.2,Strategic,completed_or_live,Ashurst UK Public M&A Review 2024,
+2024Q4,Tritax EuroBox plc,Brookfield Asset Management,557.0,28.0,Financial,competing_won,Ashurst UK Public M&A Review 2024,
+2025Q1,Harmony Energy Income Trust plc,Drax Group plc,199.9,35.0,Strategic,competing_lost,Ashurst UK Public M&A Review 2025,
+2025Q1,Care REIT plc,"CareTrust REIT, Inc.",448.0,32.8,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q1,Renewi plc,Macquarie Asset Management; British Columbia Investment Management,707.0,57.0,Financial,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q1,Dowlais Group plc,American Axle & Manufacturing,1160.0,25.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Assura plc,KKR; Stonepeak,1700.0,39.2,PE,competing_lost,Ashurst UK Public M&A Review 2025,
+2025Q2,De La Rue plc,Atlas Holdings LLC,263.0,19.0,PE,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Harmony Energy Income Trust plc,Foresight Group LLP,209.9,42.0,Financial,competing_won,Ashurst UK Public M&A Review 2025,
+2025Q2,Deliveroo plc,"DoorDash, Inc.",2900.0,29.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Urban Logistics REIT plc,LondonMetric Property Plc,698.9,21.8,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Bakkavor Group plc,Greencore Group plc,1200.0,32.5,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Assura plc,Primary Health Properties PLC,1790.0,47.1,Strategic,competing_won,Ashurst UK Public M&A Review 2025,
+2025Q2,Warehouse REIT plc,Blackstone Inc.,489.0,39.6,Financial,competing_won,Ashurst UK Public M&A Review 2025,
+2025Q2,Warehouse REIT plc,Tritax Big Box REIT plc,485.2,38.6,Strategic,competing_lost,Ashurst UK Public M&A Review 2025,
+2025Q2,Alphawave IP Group plc,Qualcomm Incorporated,1780.0,96.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,Reported US$2.4bn; converted at ~1.35 $/£ (approximate)
+2025Q2,Ricardo plc,WSP Global Inc.,281.0,28.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Pod Point Group Holdings plc,EDF Energy Customers Limited,10.6,24.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Adriatic Metals plc,Dundee Precious Metals Inc.,924.0,50.5,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Downing Renewables & Infrastructure Trust plc,Bagnall Energy Limited,174.6,23.6,Financial,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q2,Spectris plc,Advent International,4200.0,101.2,PE,competing_lost,Ashurst UK Public M&A Review 2025,
+2025Q3,Petershill Partners plc,Petershill Partners (majority holder),690.0,35.0,Financial,completed_or_live,Ashurst UK Public M&A Review 2025,Reported US$921m; converted at ~1.33 $/£ (approximate)
+2025Q3,Treatt plc,Exponent Private Equity,173.8,29.5,PE,superseded,Ashurst UK Public M&A Review 2025,
+2025Q3,John Wood Group PLC,Dar Al-Handasah,207.6,62.7,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q3,Empiric Student Property plc,The Unite Group plc,723.0,10.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q3,Just Group plc,Brookfield Wealth Solutions,2400.0,75.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q3,Alpha Group International plc,"Corpay, Inc.",1810.0,55.0,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q3,Apax Global Alpha Limited,Vehicle advised by Apax Partners,790.0,18.8,Financial,completed_or_live,Ashurst UK Public M&A Review 2025,Reported EUR916.5m; converted at ~1.16 EUR/£ (approximate)
+2025Q3,Spectris plc,KKR,4200.0,104.9,PE,competing_won,Ashurst UK Public M&A Review 2025,
+2025Q4,International Personal Finance plc,BasePoint Capital LLC,543.0,31.1,PE,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q4,SolGold plc,Jiangxi Copper Company,867.0,7.1,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q4,JTC plc,Permira,2300.0,36.7,PE,completed_or_live,Ashurst UK Public M&A Review 2025,
+2025Q4,TT Electronics plc,Cicor Technologies,287.0,58.0,Strategic,lapsed,Ashurst UK Public M&A Review 2025,
+2025Q4,Walker Crips Group plc,Philip Brokerage Pte Ltd,5.96,86.7,Strategic,completed_or_live,Ashurst UK Public M&A Review 2025,
+2026Q1,Amedeo Air Four Plus Limited,Lesha Bank LLC,190.0,33.0,Financial,completed_or_live,Ashurst UK Public M&A Update Q1 2026,
+2026Q1,CAB Payments Holdings plc,Helios Investors,222.0,23.0,PE,completed_or_live,Ashurst UK Public M&A Update Q1 2026,Reported US$297m; converted at ~1.34 $/£ (approximate)
+2026Q1,Beazley plc,Zurich Insurance Group,8100.0,59.8,Strategic,completed_or_live,Ashurst UK Public M&A Update Q1 2026,
+2026Q1,Augmentum Fintech plc,Verdane,185.7,27.0,Financial,completed_or_live,Ashurst UK Public M&A Update Q1 2026,
+2026Q1,Schroders plc,"Nuveen, LLC",9900.0,29.0,Strategic,completed_or_live,Ashurst UK Public M&A Update Q1 2026,
+2026Q1,Life Science REIT plc,The British Land Company PLC,150.0,21.0,Strategic,completed_or_live,Ashurst UK Public M&A Update Q1 2026,
+2026Q2,Intuitive Investments Group plc,Acceler8 Ventures plc,600.0,45.3,Strategic,completed_or_live,Ashurst UK Public M&A Update Q2 2026,
+2026Q2,Pharos Energy plc,Ratio Petroleum Energy LP,120.2,6.6,Strategic,competing_won,Ashurst UK Public M&A Update Q2 2026,Raised to 32.82p/share (~£146.4m) on 7 Aug 2026 to beat Serica (Q3 2026); status updated Nov 2026
+2026Q2,Integrated Diagnostics Holdings plc,Founder shareholders,218.0,-11.2,Financial,completed_or_live,Ashurst UK Public M&A Update Q2 2026,Reported US$290.7m; converted at ~1.34 $/£ (approximate); offer at a discount
+2026Q2,Alternative Income REIT plc,Glenstone REIT plc,57.5,2.4,Strategic,completed_or_live,Ashurst UK Public M&A Update Q2 2026,
+2026Q2,Intertek Group plc,EQT,9300.0,38.0,PE,completed_or_live,Ashurst UK Public M&A Update Q2 2026,Other sources report ~60% premium vs undisturbed price pre-approach
+2026Q2,Tate & Lyle PLC,Ingredion Incorporated,2700.0,58.7,Strategic,completed_or_live,Ashurst UK Public M&A Update Q2 2026,
+2026Q2,Bluefield Solar Income Fund Limited,Drax Group plc,548.0,28.0,Strategic,completed_or_live,Ashurst UK Public M&A Update Q2 2026,
+2026Q2,Treatt plc,Dohler Group SE,183.0,48.0,Strategic,completed_or_live,Ashurst UK Public M&A Update Q2 2026,
+2026Q2,Senior plc,Tinicum Incorporated; Blackstone Inc.,1280.0,15.9,PE,completed_or_live,Ashurst UK Public M&A Update Q2 2026,
+2026Q3,Capricorn Energy PLC,Genel Energy plc,271.0,34.2,Strategic,competing_won,HSF Kramer UK Public M&A Monthly Update Jul 2026; Rule 2.7 announcement,Premium computed: 357p offer value / 266p undisturbed close (10 Mar 2026). Raised to US$5.74/share (~US$436m) on 25 Sep 2026 (63% premium); DNO did not raise
+2026Q3,Capricorn Energy PLC,DNO ASA,294.0,45.0,Strategic,competing_lost,HSF Kramer UK Public M&A Monthly Update Sep 2026; Rule 2.7 announcement,Premium vs undisturbed close per Rule 2.7/press (may differ from Ashurst definition); vs 266p close 10 Mar 2026; US$396m
+2026Q3,Pharos Energy plc,Serica Energy plc,145.7,28.6,Strategic,competing_lost,HSF Kramer UK Public M&A Monthly Update Jul 2026; Rule 2.7 announcement,Premium vs undisturbed close per Rule 2.7/press (may differ from Ashurst definition); vs 25.4p close 23 Jun 2026; Serica withdrew Aug 2026
+2026Q3,Rotork plc,ABB Ltd,4136.0,73.0,Strategic,completed_or_live,HSF Kramer UK Public M&A Monthly Update Jul 2026; Rule 2.7 announcement,Premium of 503p cash vs 290.8p close 15 Jul 2026 (62.7% vs 3-month VWAP)
+2026Q3,Mitie Group plc,OCS Group Topco Limited,3100.0,44.7,PE,completed_or_live,HSF Kramer UK Public M&A Monthly Update Jul 2026; Rule 2.7 announcement,Bidder is PE-backed strategic (OCS owned by Clayton Dubilier & Rice); classified PE - check. Premium of 218.5p cash vs 151p close 20 Jul 2026 (46.8% incl. dividend)
+2026Q3,Picton Property Income Limited,LondonMetric Property Plc; Schroder Real Estate Investment Trust Limited,404.0,7.0,Strategic,completed_or_live,HSF Kramer UK Public M&A Monthly Update Jul 2026; Rule 2.7 announcement,All-share offer; premium vs 73.5p close (latest practicable date); 0.9% vs undisturbed price before Jan 2026 sale process
+2026Q3,SEGRO plc,"Prologis, Inc.",14300.0,39.0,Strategic,completed_or_live,HSF Kramer UK Public M&A Monthly Update Aug 2026; Rule 2.7 announcement,"Share offer with partial cash alternative; 1,031.7p vs 742p close 23 Jun 2026. HSF lists £14bn; £14.3bn per Rule 2.7. Earlier 'US$18.7bn' figure was in dollars"
+2026Q3,Harworth Group plc,Peel Holdings Group Limited,582.88,20.1,Strategic,completed_or_live,HSF Kramer UK Public M&A Monthly Update Aug 2026; Rule 2.7 announcement,"Hostile; bidder already held ~30%. Premium vs 143.6p close 5 Aug 2026. Raised to 187p final (~£631.7m, 30.2%) and recommended; unconditional"
+2026Q3,easyJet plc,"Apollo Global Management, Inc.",5700.0,81.0,PE,completed_or_live,HSF Kramer UK Public M&A Monthly Update Aug 2026; Rule 2.7 announcement,"Premium of 715p vs 394p close 28 May 2026 (undisturbed, before Castlelake approach)"
+2026Q3,Pinewood Technologies Group plc,Ridgeview Partners LLC,545.0,43.0,PE,completed_or_live,HSF Kramer UK Public M&A Monthly Update Aug 2026; Rule 2.7 announcement,Premium of 448p vs 314p close 23 Jul 2026
+2026Q3,Bodycote plc,"Veritas Capital Fund Management, L.L.C.",1640.0,44.0,PE,completed_or_live,HSF Kramer UK Public M&A Monthly Update Sep 2026; Rule 2.7 announcement,Premium of 932.8p cash vs closing price before offer period (per Rule 2.7); 940p incl. dividend; outbid CVC possible offer
+2026Q3,Gamma Communications plc,Epiris LLP,1015.0,53.0,PE,completed_or_live,HSF Kramer UK Public M&A Monthly Update Sep 2026; Rule 2.7 announcement,"Premium of 1,120p vs 732p close 7 Apr 2026; FTSE 250 / Main Market per bidder counsel (Latham); formerly AIM"
+2026Q3,Spire Healthcare Group plc,Toscafund Asset Management LLP; THCP Advisory Limited; Ares Management Limited,1030.0,66.2,Financial,completed_or_live,HSF Kramer UK Public M&A Monthly Update Sep 2026; Rule 2.7 announcement,"Toscafund (2nd largest holder) is a hedge fund manager, so Financial not PE - check. Premium of 250p vs 150.4p close 13 May 2026"

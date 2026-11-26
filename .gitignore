@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Downloaded data: LSEG data is licensed to UCL for academic use and may not be redistributed;
+# the free-data downloads are large and can be re-created with scripts 01-06
+data/raw/
+data/processed/
+
+# Company-level tables built from LSEG data (hundreds of companies). Re-create with scripts 11-14.
+outputs/scores_all_snapshots.csv
+outputs/current_ranking.csv
+outputs/shortlist_lbo.csv
+outputs/lbo_calibration_past_deals.csv
+
+# Personal working notes
+docs/handoff-take-private-project.md
+docs/CV_AND_PITCH.md
+
+# Excel temporary files
+~$*.xlsx

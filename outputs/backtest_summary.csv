@@ -1,0 +1,61 @@
+sample,rule,outcome,snapshot,companies,targets,targets_in_top_fifth,expected_by_chance,capture_rate,ci95_low,ci95_high,auc,perm_p_value
+All-Share operating cos (headline),Composite score (pre-specified),Any bidder,2023-01-01,262,10,1,2.0,0.1,0.01787574951572113,0.4041563854975721,0.5404761904761904,
+All-Share operating cos (headline),Composite score (pre-specified),Any bidder,2024-01-01,260,11,1,2.2,0.09090909090909091,0.01623175226282597,0.3773646254862038,0.4315443592552026,
+All-Share operating cos (headline),Composite score (pre-specified),Any bidder,2025-01-01,253,9,3,1.8,0.3333333333333333,0.12058159868274293,0.6458026525009102,0.5710382513661202,
+All-Share operating cos (headline),Composite score (pre-specified),Any bidder,2026-01-01,251,12,3,2.4,0.25,0.08894003962896138,0.53231033912066,0.6537656903765691,
+All-Share operating cos (headline),Composite score (pre-specified),Any bidder,Pooled,1026,42,8,8.4,0.19047619047619047,0.09981889609856436,0.33301067354996444,0.5460220673635308,0.1596
+All-Share operating cos (headline),Composite score (pre-specified),PE bidder,2023-01-01,262,7,0,1.4,0.0,0.0,0.35433884297520657,0.5294117647058824,
+All-Share operating cos (headline),Composite score (pre-specified),PE bidder,2024-01-01,260,1,0,0.2,0.0,0.0,0.7934567085261071,0.5945945945945946,
+All-Share operating cos (headline),Composite score (pre-specified),PE bidder,2025-01-01,253,3,1,0.6,0.3333333333333333,0.0614903152761605,0.7923450448735121,0.52,
+All-Share operating cos (headline),Composite score (pre-specified),PE bidder,2026-01-01,251,8,0,1.6,0.0,0.0,0.3244156195108769,0.5576131687242798,
+All-Share operating cos (headline),Composite score (pre-specified),PE bidder,Pooled,1026,19,1,3.8,0.05263157894736842,0.009351752490529969,0.2463921533654521,0.535305493127058,0.3448
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,Any bidder,2023-01-01,262,10,1,2.0,0.1,0.01787574951572113,0.4041563854975721,0.39166666666666666,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,Any bidder,2024-01-01,260,11,3,2.2,0.2727272727272727,0.09745880573921467,0.5656502930102463,0.5775179177668804,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,Any bidder,2025-01-01,253,9,2,1.8,0.2222222222222222,0.06322376231222723,0.5474166563271946,0.5404896421845574,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,Any bidder,2026-01-01,251,12,3,2.4,0.25,0.08894003962896138,0.53231033912066,0.5637140637140637,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,Any bidder,Pooled,1026,42,9,8.4,0.21428571428571427,0.11705668531051237,0.3594013789804373,0.5144999113542538,0.2584
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,PE bidder,2023-01-01,262,7,0,1.4,0.0,0.0,0.35433884297520657,0.34509803921568627,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,PE bidder,2024-01-01,260,1,0,0.2,0.0,0.0,0.7934567085261071,0.01593625498007968,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,PE bidder,2025-01-01,253,3,0,0.6,0.0,0.0,0.5615060804490177,0.3939393939393939,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,PE bidder,2026-01-01,251,8,1,1.6,0.125,0.02241690886329617,0.4708948057698615,0.48739495798319327,
+All-Share operating cos (headline),Benchmark: cheapest EV/EBITDA,PE bidder,Pooled,1026,19,1,3.8,0.05263157894736842,0.009351752490529969,0.2463921533654521,0.3775073247689881,0.7586
+All-Share operating cos (headline),Benchmark: smallest market cap,Any bidder,2023-01-01,262,10,7,2.0,0.7,0.39677321997956516,0.892210712513788,0.792063492063492,
+All-Share operating cos (headline),Benchmark: smallest market cap,Any bidder,2024-01-01,260,11,0,2.2,0.0,2.7755575615628914e-17,0.2588400172488141,0.4994523548740416,
+All-Share operating cos (headline),Benchmark: smallest market cap,Any bidder,2025-01-01,253,9,4,1.8,0.4444444444444444,0.188775429471914,0.7333526542559703,0.6799268404206675,
+All-Share operating cos (headline),Benchmark: smallest market cap,Any bidder,2026-01-01,251,12,3,2.4,0.25,0.08894003962896138,0.53231033912066,0.5732217573221757,
+All-Share operating cos (headline),Benchmark: smallest market cap,Any bidder,Pooled,1026,42,14,8.4,0.3333333333333333,0.2101228076197232,0.4844777298833308,0.627694618030325,0.0072
+All-Share operating cos (headline),Benchmark: smallest market cap,PE bidder,2023-01-01,262,7,5,1.4,0.7142857142857143,0.35892909014821267,0.9177828342909844,0.8100840336134454,
+All-Share operating cos (headline),Benchmark: smallest market cap,PE bidder,2024-01-01,260,1,0,0.2,0.0,0.0,0.7934567085261071,0.3590733590733591,
+All-Share operating cos (headline),Benchmark: smallest market cap,PE bidder,2025-01-01,253,3,2,0.6,0.6666666666666666,0.2076549551264879,0.9385096847238394,0.6827309236947792,
+All-Share operating cos (headline),Benchmark: smallest market cap,PE bidder,2026-01-01,251,8,1,1.6,0.125,0.02241690886329617,0.4708948057698615,0.5205761316872428,
+All-Share operating cos (headline),Benchmark: smallest market cap,PE bidder,Pooled,1026,19,8,3.8,0.42105263157894735,0.2314162039203038,0.6372444853483988,0.6443967772313487,0.022
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),Any bidder,2023-01-01,186,2,0,0.4,0.0,0.0,0.6576280471103807,0.4945652173913043,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),Any bidder,2024-01-01,192,10,2,2.0,0.2,0.056680947980693314,0.5098431532792765,0.5016483516483516,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),Any bidder,2025-01-01,185,5,2,1.0,0.4,0.1176182311592533,0.769280067791163,0.6811111111111111,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),Any bidder,2026-01-01,184,9,4,1.8,0.4444444444444444,0.188775429471914,0.7333526542559703,0.7250793650793651,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),Any bidder,Pooled,747,26,8,5.2,0.3076923076923077,0.16501120939792674,0.49988611514231246,0.6072762189267044,0.0438
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),PE bidder,2023-01-01,186,1,0,0.2,0.0,0.0,0.7934567085261071,0.7189189189189189,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),PE bidder,2024-01-01,192,1,0,0.2,0.0,0.0,0.7934567085261071,0.7015706806282722,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),PE bidder,2025-01-01,185,1,1,0.2,1.0,0.20654329147389294,1.0,0.9347826086956522,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),PE bidder,2026-01-01,184,7,3,1.4,0.42857142857142855,0.15821692226262685,0.7495457695909742,0.6924939467312349,
+"FTSE 350 only (exploratory, chosen after seeing results)",Composite score (pre-specified),PE bidder,Pooled,747,10,4,2.0,0.4,0.16817758120350967,0.6873304525498135,0.7142469470827679,0.0518
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,Any bidder,2023-01-01,186,2,0,0.4,0.0,0.0,0.6576280471103807,0.18478260869565216,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,Any bidder,2024-01-01,192,10,5,2.0,0.5,0.23658959361548731,0.7634104063845126,0.5909604519774011,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,Any bidder,2025-01-01,185,5,2,1.0,0.4,0.1176182311592533,0.769280067791163,0.6011299435028249,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,Any bidder,2026-01-01,184,9,2,1.8,0.2222222222222222,0.06322376231222723,0.5474166563271946,0.5200258397932817,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,Any bidder,Pooled,747,26,9,5.2,0.34615384615384615,0.19412014972852126,0.5377977099036699,0.5352112676056338,0.191
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,PE bidder,2023-01-01,186,1,0,0.2,0.0,0.0,0.7934567085261071,0.21081081081081082,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,PE bidder,2024-01-01,192,1,0,0.2,0.0,0.0,0.7934567085261071,0.016129032258064516,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,PE bidder,2025-01-01,185,1,0,0.2,0.0,0.0,0.7934567085261071,0.5469613259668509,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,PE bidder,2026-01-01,184,7,2,1.4,0.2857142857142857,0.0822171657090155,0.6410709098517873,0.541871921182266,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: cheapest EV/EBITDA,PE bidder,Pooled,747,10,2,2.0,0.2,0.056680947980693314,0.5098431532792765,0.4471074380165289,0.35
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,Any bidder,2023-01-01,186,2,0,0.4,0.0,0.0,0.6576280471103807,0.5489130434782609,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,Any bidder,2024-01-01,192,10,3,2.0,0.3,0.10778928748621183,0.6032267800204347,0.6467032967032967,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,Any bidder,2025-01-01,185,5,2,1.0,0.4,0.1176182311592533,0.769280067791163,0.7211111111111111,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,Any bidder,2026-01-01,184,9,2,1.8,0.2222222222222222,0.06322376231222723,0.5474166563271946,0.6177777777777778,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,Any bidder,Pooled,747,26,7,5.2,0.2692307692307692,0.13704275525067386,0.46083403419761304,0.6421636615811374,0.0102
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,PE bidder,2023-01-01,186,1,0,0.2,0.0,0.0,0.7934567085261071,0.4540540540540541,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,PE bidder,2024-01-01,192,1,0,0.2,0.0,0.0,0.7934567085261071,0.4869109947643979,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,PE bidder,2025-01-01,185,1,0,0.2,0.0,0.0,0.7934567085261071,0.4782608695652174,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,PE bidder,2026-01-01,184,7,2,1.4,0.2857142857142857,0.0822171657090155,0.6410709098517873,0.6376109765940274,
+"FTSE 350 only (exploratory, chosen after seeing results)",Benchmark: smallest market cap,PE bidder,Pooled,747,10,2,2.0,0.2,0.056680947980693314,0.5098431532792765,0.5919945725915875,0.1436
